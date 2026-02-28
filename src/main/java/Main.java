@@ -35,7 +35,7 @@ public class Main {
 
         Map<String, Book> map = new HashMap<>();
 
-        try (BufferedReader reader = new BufferedReader(new FileReader("D:\\JavaProjects\\Students and books\\src\\main\\resources\\books"))) {
+        try (BufferedReader reader = new BufferedReader(new FileReader("src/main/resources/books"))) {
             while (reader.ready()) {
                 String line = reader.readLine();
                 if (line != null) {
@@ -65,7 +65,7 @@ public class Main {
     public static List<Student> getStudents() {
         List<Student> students = new ArrayList<>();
 
-        try (BufferedReader reader = new BufferedReader(new FileReader("D:\\JavaProjects\\Students and books\\src\\main\\resources\\students"))) {
+        try (BufferedReader reader = new BufferedReader(new FileReader("src/main/resources/students"))) {
 
             while (reader.ready()) {
                 String line = reader.readLine();
